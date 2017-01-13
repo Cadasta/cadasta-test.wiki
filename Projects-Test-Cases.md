@@ -1,0 +1,1 @@
+Here is the list of Selenium UI Automated tests available for Cadasta platform Projects.
