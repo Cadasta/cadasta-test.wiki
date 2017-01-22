@@ -13,4 +13,8 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform P
 * Change a Private Project to Public Project
 * Edit Project Details
 * Edit Project Extent
+
+### Locations, Resources, Parties, Relationships
+
+* Add Location to a Project
  
