@@ -17,4 +17,5 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform P
 ### Locations, Resources, Parties, Relationships
 
 * Add Location to a Project
+* Add Resource to a Project
  
