@@ -14,6 +14,11 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform P
 * Edit Project Details
 * Edit Project Extent
 
+### Project Search
+
+* User searches for a existing project
+* User searches for a non-existing project
+
 ### Locations, Resources, Parties, Relationships
 
 * Add Location to a Project
