@@ -23,6 +23,7 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform P
 
 * Add Location to a Project
 * Edit Location Details
+* Delete Location
 * Add Resource to a Project
 * Attach existing Resource to a new Location
 * Attach existing Resource to an existing Location
