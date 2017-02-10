@@ -4,6 +4,11 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform R
 
 * Add Resource to a Project
 
+### GPX Resources
+
+* Upload a GPX File as a Resource
+* Load GPX File on Project Map
+
 ### Location Resources
 
 * Attach existing Resource to a new Location
