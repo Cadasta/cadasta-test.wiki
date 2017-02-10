@@ -1,1 +1,13 @@
 ### Project Resources
+
+* Add Resource to a Project
+
+### Location Resources
+
+* Attach existing Resource to a new Location
+* Attach existing Resource to an existing Location
+
+### Party Resources
+
+* Attach a Resource to Party
+* Detach a Resource from Party
