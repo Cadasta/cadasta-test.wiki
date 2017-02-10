@@ -15,6 +15,7 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform R
 
 * Attach existing Resource to a new Location
 * Attach existing Resource to an existing Location
+* Add New Resource to a Location
 
 ### Party Resources
 
