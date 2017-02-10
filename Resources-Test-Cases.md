@@ -3,6 +3,8 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform R
 ### Project Resources
 
 * Add Resource to a Project
+* Detach Resource from Project
+* Delete Resource
 
 ### GPX Resources
 
