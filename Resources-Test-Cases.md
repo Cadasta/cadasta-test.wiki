@@ -28,4 +28,4 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform R
 
 * Add New Resource to Relationship
 * Attach Existing Resource to Relationship
-* Detache Resource from Relationship
+* Detach Resource from Relationship
