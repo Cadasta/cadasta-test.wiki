@@ -27,6 +27,8 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform P
 * Add Relationship to a new Location by adding a new Party
 * Add Relationship to an existing Location by adding a new Party
 * Add Relationship to an existing Location using existing Party
+* View Relationship Details
+* Edit Relationship Details
 * View Party Details
 * Edit Party
 * Delete Party
