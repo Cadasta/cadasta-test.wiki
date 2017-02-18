@@ -21,6 +21,8 @@ Here is the list of Selenium UI Automated tests available for Cadasta platform R
 * Add png file as a resource
 * Add mp3 file as a resource
 * Add mp4 file as a resource
+* Attempt adding invalid file type resource
+* Attempt adding a file with no extentions as a resource
 
 ### Location Resources
 
